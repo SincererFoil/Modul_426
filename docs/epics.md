@@ -1,6 +1,6 @@
 # Epics – Digitale Rezeptliste
 
-Ein Epic fasst zusammengehörige User Stories zusammen. Die [bestehenden Issues](https://github.com/SincererFoil/Modul_426/issues) bleiben für Akzeptanzkriterien, Schätzung und Abnahme massgeblich. Diese Übersicht dient dem Product Owner als Grundlage für Epic-Issues mit der Vorlage aus PR #22.
+Ein Epic fasst zusammengehörige User Stories zusammen. Die [bestehenden Issues](https://github.com/SincererFoil/Modul_426/issues) bleiben für Akzeptanzkriterien, Schätzung und Abnahme massgeblich. Diese Übersicht ist die Grundlage für Epic-Issues mit der vorhandenen Epic-Vorlage.
 
 ## E1 – Konto und Zugriff
 
