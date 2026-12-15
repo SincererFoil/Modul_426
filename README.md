@@ -9,7 +9,7 @@ Webanwendung für Menschen, die eigene Rezepte speichern und öffentliche Rezept
 - Rezepte ausdrücklich veröffentlichen oder wieder privat stellen
 - Öffentliche Rezepte ohne Anmeldung ansehen
 
-Weitere Funktionen stehen im [Product Backlog als GitHub Issues](https://github.com/SincererFoil/Modul_426/issues). Welche Stories in einem Sprint umgesetzt werden, entscheidet das Team im Sprint Planning.
+Weitere Funktionen und ihre Akzeptanzkriterien stehen in den [GitHub Issues](https://github.com/SincererFoil/Modul_426/issues). Welche Stories in einem Sprint umgesetzt werden, entscheidet das Team im Sprint Planning.
 
 ## Team
 
@@ -27,15 +27,18 @@ Weitere Funktionen stehen im [Product Backlog als GitHub Issues](https://github.
 - Backend: Spring Boot und Java
 - Datenbank: MySQL mit Spring Data JPA
 
+## Projektstruktur
+
+| Ordner | Inhalt |
+| --- | --- |
+| `frontend/` | Platz für das Angular-Frontend |
+| `backend/` | Platz für das Spring-Boot-Backend |
+| `docs/` | Projektantrag, Teamvereinbarung und Sprint-Unterlagen |
+| `.github/` | Vorlagen für Issues und Pull Requests |
+
 ## Dokumentation und Zusammenarbeit
 
 - [Projektantrag](docs/projektantrag.md)
-- User Stories und Akzeptanzkriterien: [GitHub Issues](https://github.com/SincererFoil/Modul_426/issues)
-- [Anforderungen und Zielgruppe](docs/requirements/rezeptliste-anforderungen.md)
-- [Product Backlog mit Schätzung](docs/produkt-backlog.md) und [Epics](docs/epics.md)
-- [Definition of Done](docs/definition-of-done.md) und [Sprint-1-Planung](docs/sprint-1/sprint-planning.md) und [Sprint-2-Planung](docs/sprint-2/sprint-planning.md)
-- Ein Branch pro Aufgabe und Änderungen an `main` über Pull Requests mit Review.
-
-## Projekt starten
-
-Die Anwendung ist noch nicht auf `main` eingerichtet. Voraussetzungen und getestete Startbefehle werden ergänzt, sobald das erste lauffähige Grundgerüst gemergt ist.
+- [Teamvereinbarung und Definition of Done](docs/team-vereinbarung.md)
+- [User Stories und Product Backlog](https://github.com/SincererFoil/Modul_426/issues)
+- Ein Branch pro Aufgabe; Änderungen an `main` über Pull Requests mit Review.
