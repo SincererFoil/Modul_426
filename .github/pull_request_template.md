@@ -16,6 +16,4 @@ Konkrete Befehle/Schritte und Ergebnis: [eintragen]
 
 Offene Punkte/Risiken: [eintragen oder keine]
 
-KI-Unterstützung (falls verwendet): [wofür; welche Teile selbst geprüft wurden]
-
 Die prüfende Person bestätigt ihre tatsächliche Prüfung im PR. Nicht geprüfte Punkte bleiben offen.
