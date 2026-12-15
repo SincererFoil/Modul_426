@@ -1,6 +1,6 @@
 # Sprint 1 – Planungsvorschlag
 
-**Zeitraum gemäss gemergter Teamvereinbarung:** 08.12.–31.12.2026. Der GitHub-Milestone `Sprint 01` ist derzeit auf den 19.12.2026 datiert; das Team muss den widersprüchlichen Termin vor der verbindlichen Planung angleichen. **Stand:** 15.12.2026. Dieses Dokument ist die vorbereitete Planung, kein Protokoll einer bereits durchgeführten Sitzung. Der Product Owner priorisiert, das Team wählt anhand seiner tatsächlichen Verfügbarkeit aus und der Scrum Master hält den Entscheid im Board fest.
+**Zeitraum gemäss Teamvereinbarung und GitHub-Milestone `Sprint 01`:** 08.12.–31.12.2026. **Stand:** 15.12.2026. Dieses Dokument ist die vorbereitete Planung, kein Protokoll einer bereits durchgeführten Sitzung. Der Product Owner priorisiert, das Team wählt anhand seiner tatsächlichen Verfügbarkeit aus und der Scrum Master hält den Entscheid im Board fest.
 
 ## Sprintziel
 
