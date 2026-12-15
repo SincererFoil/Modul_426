@@ -21,7 +21,7 @@ Zugehörige Story/Epic: # [oder keine]
 
 Verantwortlich: [nach Absprache]
 
-Planstunden mit KI-Unterstützung: [Zahl; inklusive Prüfung, Tests und Review]
+Planstunden: [Zahl; inklusive Umsetzung, Prüfung, Tests und Review]
 
 Zieltermin: [nach Absprache]
 
